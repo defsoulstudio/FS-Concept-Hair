@@ -1,0 +1,1 @@
+document.documentElement.classList.toggle('season-off',new Intl.DateTimeFormat('pt-BR',{month:'numeric',timeZone:'America/Sao_Paulo'}).format(new Date())!=='12');
